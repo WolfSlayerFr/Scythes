@@ -1,0 +1,5 @@
+name: Scythes
+version: '${project.version}'
+main: dev.scythes.ScythesPlugin
+api-version: '26.2'
+description: Six craftable scythe tiers with unique passives and custom textures.
